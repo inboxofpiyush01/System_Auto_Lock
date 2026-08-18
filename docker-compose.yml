@@ -1,0 +1,8 @@
+services:
+  system_lock_project:
+    build:
+      context: .
+      args:
+        APP_PORT: ${PORT:-8080}
+    container_name: system_lock_project-app
+    restart: unless-stopped
